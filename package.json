@@ -140,5 +140,10 @@
   },
   "gitHooks": {
     "commit-msg": "fabric verify-commit"
+  },
+  "resolutions":{
+    "minimatch":"7.4.6",
+    "commander":"9.5.0",
+    "cheerio":"1.0.0-rc.12"
   }
 }

@@ -25,6 +25,18 @@
 		icon: 'HomeOutlined',
 	},
 	{
+		path:'/bai1',
+		name:'Bài 1: Trò chơi đoán số',
+		component:'./bai1',
+		icon:'SmileOutlined',
+	},
+	{
+		path:'/bai2',
+		name:'bai2: Todo List',
+		component:'./bai2',
+		icon:'UnorderedListOutlined',
+	},
+	{
 		path: '/gioi-thieu',
 		name: 'About',
 		component: './TienIch/GioiThieu',
@@ -90,3 +102,7 @@
 		component: './exception/404',
 	},
 ];
+
+
+
+

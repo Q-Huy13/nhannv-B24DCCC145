@@ -3,6 +3,9 @@ import './components/style.less';
 import { unitName } from '@/services/base/constant';
 import { useModel } from 'umi';
 
+
+
+
 const TrangChu = () => {
 	const { data } = useModel('randomuser');
 
